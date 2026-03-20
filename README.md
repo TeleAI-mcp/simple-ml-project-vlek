@@ -1,2 +1,3 @@
-# simple-ml-project-vlek
-Automated issue comment bot repository
+# Simple Ml Project Vlek
+
+Automated issue comment bot repository.
